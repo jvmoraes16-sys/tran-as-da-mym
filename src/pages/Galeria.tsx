@@ -6,7 +6,7 @@ export default function Galeria() {
   const [filter, setFilter] = useState<string>("Todos");
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
-  const categories = ["Todos", "Box Braids", "Knotless", "Cornrows", "Stitch", "Kids"];
+  const categories = ["Todos", "Box Braids", "Knotless", "Nagô", "Kids"];
 
   const filteredGallery = filter === "Todos" 
     ? [...siteData.gallery, ...siteData.gallery, ...siteData.gallery] // Duplicando para ter mais volume visual na demo
@@ -17,16 +17,16 @@ export default function Galeria() {
       <div className="max-w-7xl mx-auto px-6 mb-16 text-center">
         <h1 className="text-5xl md:text-6xl font-serif text-brand-white mb-6">Galeria de Estilos</h1>
         <p className="text-brand-white/70 max-w-2xl mx-auto text-lg mb-12">
-          Explore nossos trabalhos mais recentes. Da delicadeza das knotless ao design complexo das cornrows.
+          Explore nossos trabalhos mais recentes. Da delicadeza das knotless ao design marcante das tranças nagô.
         </p>
         
         {/* Filtros */}
-        <div className="flex flex-wrap justify-center gap-4 mb-16">
+        <div className="flex flex-wrap justify-center gap-2 sm:gap-4 mb-16 px-2">
           {categories.map((cat) => (
             <button
               key={cat}
               onClick={() => setFilter(cat)}
-              className={`px-8 py-3 text-[10px] tracking-[0.2em] uppercase font-bold transition-all shadow-[0_0_15px_rgba(212,175,55,0.05)] ${
+              className={`px-4 sm:px-8 py-3 w-[45%] sm:w-auto text-[9px] sm:text-[10px] tracking-[0.1em] sm:tracking-[0.2em] uppercase font-bold transition-all shadow-[0_0_15px_rgba(212,175,55,0.05)] ${
                 filter === cat 
                   ? "bg-brand-gold text-black border border-brand-gold" 
                   : "bg-[#141414] border border-[#D4AF37]/20 text-brand-white/70 hover:border-brand-gold hover:text-brand-gold"

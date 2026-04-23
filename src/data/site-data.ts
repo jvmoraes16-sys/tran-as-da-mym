@@ -16,7 +16,7 @@ export const siteData = {
       shortDesc: "Clássicas, versáteis e protetoras",
       time: "3 a 5 horas",
       price: "R$ 190+",
-      image: "https://images.unsplash.com/photo-1595426113941-6eada72e90f2?auto=format&fit=crop&q=80&w=800",
+      image: "https://i.ibb.co/Swh0nqJ1/Screenshot-20260423-165158-Instagram.jpg",
       aftercare: ["Dormir com touca de cetim", "Lavar a raiz com shampoo diluído", "Hidratar o couro cabeludo"]
     },
     {
@@ -26,7 +26,7 @@ export const siteData = {
       shortDesc: "Sem tensão, acabamento natural e leveza",
       time: "3 a 5 horas",
       price: "R$ 190+",
-      image: "https://images.unsplash.com/photo-1615849830501-7fa1e5d762e5?auto=format&fit=crop&q=80&w=800",
+      image: "https://i.ibb.co/Ngq8d5TX/Screenshot-20260423-165254-Instagram.jpg",
       aftercare: ["Evitar prender nos primeiros dias", "Usar fronha de cetim", "Óleo natural na raiz"]
     },
     {
@@ -36,7 +36,7 @@ export const siteData = {
       shortDesc: "Estilo nagô clássico ou desenhado",
       time: "1 a 2 horas",
       price: "R$ 50+",
-      image: "https://images.unsplash.com/photo-1583001809873-c8d4511516e8?auto=format&fit=crop&q=80&w=800",
+      image: "https://i.ibb.co/7tBfxjkk/Screenshot-20260423-165357-Instagram.jpg",
       aftercare: ["Proteger com durag", "Usar pomada para baixar o frizz", "Não coçar excessivamente"]
     },
     {
@@ -46,15 +46,15 @@ export const siteData = {
       shortDesc: "Delicadeza e cuidado para os pequenos",
       time: "1 a 2 horas",
       price: "R$ 20+",
-      image: "https://images.unsplash.com/photo-1510006767352-8758b2cdbd86?auto=format&fit=crop&q=80&w=800",
+      image: "https://i.ibb.co/vWzxQp8/Screenshot-20260423-165441-Instagram.jpg",
       aftercare: ["Acessórios confortáveis", "Touca ajustável", "Cuidado extra na finalização"]
     }
   ],
   gallery: [
-    { category: "Box Braids", url: "https://images.unsplash.com/photo-1595426113941-6eada72e90f2?auto=format&fit=crop&q=80&w=600" },
-    { category: "Knotless", url: "https://images.unsplash.com/photo-1615849830501-7fa1e5d762e5?auto=format&fit=crop&q=80&w=600" },
-    { category: "Nagô", url: "https://images.unsplash.com/photo-1583001809873-c8d4511516e8?auto=format&fit=crop&q=80&w=600" },
-    { category: "Kids", url: "https://images.unsplash.com/photo-1510006767352-8758b2cdbd86?auto=format&fit=crop&q=80&w=600" }
+    { category: "Box Braids", url: "https://i.ibb.co/Swh0nqJ1/Screenshot-20260423-165158-Instagram.jpg" },
+    { category: "Knotless", url: "https://i.ibb.co/Ngq8d5TX/Screenshot-20260423-165254-Instagram.jpg" },
+    { category: "Nagô", url: "https://i.ibb.co/7tBfxjkk/Screenshot-20260423-165357-Instagram.jpg" },
+    { category: "Kids", url: "https://i.ibb.co/vWzxQp8/Screenshot-20260423-165441-Instagram.jpg" }
   ],
   testimonials: [
     {

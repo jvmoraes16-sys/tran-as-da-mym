@@ -69,8 +69,9 @@ export default function Navbar() {
 
         {/* Mobile Toggle */}
         <button
-          className="md:hidden text-brand-white hover:text-[#D4AF37] transition-colors"
+          className="md:hidden p-2 -mr-2 text-brand-white hover:text-[#D4AF37] transition-colors"
           onClick={() => setIsOpen(!isOpen)}
+          aria-label="Alternar menu"
         >
           {isOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
@@ -78,24 +79,26 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 w-full bg-[#0B0B0B]/95 backdrop-blur-md border-b border-[#D4AF37]/10 shadow-lg py-6 flex flex-col items-center space-y-6 animate-in slide-in-from-top-2">
+        <div className="md:hidden absolute top-full left-0 w-full bg-[#0B0B0B]/95 backdrop-blur-md border-b border-[#D4AF37]/10 shadow-lg py-4 flex flex-col items-center animate-in slide-in-from-top-2">
           {links.map((link) => (
             <Link
               key={link.path}
               to={link.path}
-              className={`text-[11px] font-medium tracking-[0.2em] uppercase transition-colors ${
-                location.pathname === link.path ? "text-[#D4AF37]" : "text-brand-white/80"
+              className={`w-full text-center py-4 text-[12px] font-bold tracking-[0.2em] uppercase transition-colors ${
+                location.pathname === link.path ? "text-[#D4AF37] bg-white/5" : "text-brand-white/80 active:bg-white/5"
               }`}
             >
               {link.name}
             </Link>
           ))}
-          <Link
-            to="/agendamento"
-            className="px-8 py-3 bg-[#D4AF37] text-black font-bold text-[11px] uppercase tracking-widest rounded-none hover:bg-[#F5E6C8] transition-colors shadow-[0_0_20px_rgba(212,175,55,0.2)]"
-          >
-            Agendar Agora
-          </Link>
+          <div className="w-full px-6 pt-4 pb-2">
+            <Link
+              to="/agendamento"
+              className="block w-full text-center py-4 bg-[#D4AF37] text-black font-bold text-[12px] uppercase tracking-widest rounded-none hover:bg-[#F5E6C8] transition-colors shadow-[0_0_20px_rgba(212,175,55,0.2)]"
+            >
+              Agendar Agora
+            </Link>
+          </div>
         </div>
       )}
     </nav>

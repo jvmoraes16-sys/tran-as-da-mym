@@ -11,7 +11,7 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1615849830501-7fa1e5d762e5?auto=format&fit=crop&q=80&w=2000" 
+            src="https://i.ibb.co/qFgDBZQZ/IMG-20250828-WA0180.jpg" 
             alt="Hero Background" 
             className="w-full h-full object-cover opacity-40"
           />
@@ -31,7 +31,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <Link 
               to="/agendamento" 
-              className="px-8 py-4 bg-brand-gold text-brand-black text-center font-bold uppercase tracking-widest text-xs shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:bg-brand-gold-light hover:-translate-y-1 transition-all duration-300"
+              className="w-full sm:w-auto px-8 py-4 bg-brand-gold text-brand-black text-center font-bold uppercase tracking-widest text-[11px] outline-none shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:bg-brand-gold-light active:bg-[#C5A030] hover:-translate-y-1 transition-all duration-300"
             >
               Agendar Horário
             </Link>
@@ -39,7 +39,7 @@ export default function Home() {
               href={whatsappLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-8 py-4 bg-transparent border border-brand-beige/30 text-brand-beige text-center font-bold uppercase tracking-widest text-xs hover:border-brand-gold hover:text-brand-gold transition-all duration-300"
+              className="w-full sm:w-auto px-8 py-4 bg-transparent border border-brand-beige/30 text-brand-beige text-center font-bold uppercase tracking-widest text-[11px] outline-none hover:border-brand-gold hover:text-brand-gold active:bg-brand-gold/10 transition-all duration-300"
             >
               Falar no WhatsApp
             </a>
@@ -53,8 +53,8 @@ export default function Home() {
           <div className="text-center mb-16">
             <h2 className="text-[10px] tracking-widest text-brand-gold uppercase mb-4">Inspire-se</h2>
             <h3 className="text-4xl md:text-5xl font-serif text-brand-white mb-6">Nosso Portfólio</h3>
-            <p className="text-brand-white/70 max-w-2xl mx-auto">
-              Box Braids, Knotless, Cornrows, Stitch Braids e estilos Infantis. Encontre a trança perfeita para você.
+            <p className="text-brand-white/70 max-w-2xl mx-auto px-4 md:px-0">
+              Box Braids, Knotless, Nagô e estilos Infantis. Encontre a trança perfeita para você.
             </p>
           </div>
           
@@ -67,7 +67,7 @@ export default function Home() {
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-black/90 via-transparent to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
                   <span className="text-brand-white font-serif text-xl tracking-wide border-b border-brand-gold pb-1">{item.category}</span>
                 </div>
               </div>
@@ -138,10 +138,10 @@ export default function Home() {
           <div>
             <h2 className="text-[10px] tracking-[0.5em] text-[#D4AF37] uppercase mb-4 font-bold">A Artista</h2>
             <h3 className="text-4xl md:text-5xl font-serif text-brand-white mb-8">Quem é a {siteData.ownerName.split(' ')[0]}</h3>
-            <p className="text-[#F5E6C8]/80 text-lg leading-relaxed mb-6">
+            <p className="text-[#F5E6C8]/80 text-lg leading-relaxed mb-6 px-4 sm:px-0">
               Na Tranças da Mym, cada trança é feita com atenção aos detalhes, qualidade e estilo. Nosso objetivo é oferecer penteados que valorizem sua beleza e durem por semanas.
             </p>
-            <p className="text-[#F5E6C8]/60 leading-relaxed mb-10">
+            <p className="text-[#F5E6C8]/60 leading-relaxed mb-10 px-4 sm:px-0">
               Com anos de experiência e paixão pela cultura estética das tranças, transformo fios em obras de arte modernas. Acredito que o cabelo é sua coroa, e meu trabalho é garantir que ela seja tecida com perfeição.
             </p>
             <div className="mt-8">

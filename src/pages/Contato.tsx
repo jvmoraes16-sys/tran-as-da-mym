@@ -50,7 +50,7 @@ export default function Contato() {
               <Instagram className="w-6 h-6 text-[#D4AF37]" />
             </div>
             <h3 className="text-xl font-serif text-brand-white mb-4 relative z-10">Redes Sociais</h3>
-            <p className="text-[#F5E6C8]/60 mb-6 text-[15px] relative z-10 tracking-widest">@trancasdamym</p>
+            <p className="text-[#F5E6C8]/60 mb-6 text-[15px] relative z-10 tracking-widest">@trancas_da.mym</p>
             <a 
               href={siteData.social.instagram} 
               target="_blank" 

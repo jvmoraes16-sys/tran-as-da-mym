@@ -34,7 +34,7 @@ export default function Servicos() {
                 {service.description}
               </p>
               
-              <div className="grid grid-cols-2 gap-6 mb-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mb-10">
                 <div className="bg-[#141414] border border-[#D4AF37]/10 p-4 flex flex-col">
                   <span className="flex items-center text-brand-white/50 text-[10px] uppercase tracking-[0.2em] mb-2">
                     <Clock size={12} className="mr-2 text-brand-gold" /> Tempo Médio
